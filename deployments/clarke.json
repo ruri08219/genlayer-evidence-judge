@@ -1,0 +1,17 @@
+{
+  "contract": "EvidenceJudge",
+  "network": "Genlayer Clarke Testnet",
+  "chainId": 4221,
+  "contractAddress": "0xAEbca062d61E40E979b2b192C1087dc8148fEa7e",
+  "deployTxHash": "0xa2826d505bc12ea7d834cbc7c1dc5853584afa938b2bd8c8ea199f63d0b45615",
+  "deployer": "0x1751ee92b31146087EcFAE2328D36B32d760B7f5",
+  "explorer": "https://scan.clarke.genlayer.com/address/0xAEbca062d61E40E979b2b192C1087dc8148fEa7e",
+  "verified": "isSuccessful(tx)=true; get_case_count()=0 read back via genlayer-js 2026-12-19",
+  "demo": {
+    "openCaseTx": "0x7596534367a4305bef905e151dd5d58363fcca05e673fe5cf4fc46dc2a1cb7c1",
+    "caseId": "0",
+    "depositGEN": "2",
+    "claimant": "0x31f2642f10c2ff42edc6de849bee3385fa88c7af",
+    "evidenceUrl": "https://testnet-faucet.genlayer.foundation"
+  }
+}
