@@ -12,6 +12,12 @@
     "caseId": "0",
     "depositGEN": "2",
     "claimant": "0x31f2642f10c2ff42edc6de849bee3385fa88c7af",
-    "evidenceUrl": "https://testnet-faucet.genlayer.foundation"
+    "evidenceUrl": "https://testnet-faucet.genlayer.foundation",
+    "resolveTxRound1Undetermined": "0xb2ece71ea5b9116a37b4d6a0dbe0b711a93a850b5ca5aed29c34d6ffd6f21798",
+    "resolveTx": "0xdf876cd575d53d5ef6556b613e623a1dbea2b19e115384043dc1056eafdf16d6",
+    "verdict": "RESOLVED_SUPPORTED",
+    "reasoning": "Evidence states: 'ONE GEN BALANCE, BOTH TESTNETS' and 'Bradbury Phase 3 and Clarke run on the same chain (ID 4221), so GEN from this faucet works on either.' This matches the claim verbatim.",
+    "claimantCreditWei": "2000000000000000000",
+    "resolvedAt": "2026-12-18T22:30:51+00:00"
   }
 }
